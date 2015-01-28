@@ -71,7 +71,7 @@ Example XDI result:
 
 ***
 
-**Step 6:** Clicking on a Cloud Card displays it on the web using the [Cloud Card Viewer](http://cloud-cards.xdi2.org/).
+**Step 6:** Clicking on a Cloud Card displays it on the web using the [Cloud Card Viewer](https://cloud-cards.xdi2.org/) ([source](https://github.com/projectdanube/xdi2-cloudcards)).
 
 [![](http://projectdanube.github.io/xdi-ninja/shot_ninja_6.png)](http://projectdanube.github.io/xdi-ninja/shot_ninja_6.png)
 
@@ -98,6 +98,6 @@ Example XDI message to update an attribute on the Cloud Card:
 
 ***
 
-**Step 9:** The XDI Ninja! plugin also has functionality that integrates with the [Cloud Messenger]([source](https://github.com/projectdanube/xdi2-messenger)). When a new message arrives in your XDI Cloud, a notification is displayed.
+**Step 9:** The XDI Ninja! plugin also has functionality that integrates with the [Cloud Messenger](https://cloud-messenger.xdi2.org/) ([source](https://github.com/projectdanube/xdi2-messenger)). When a new message arrives in your XDI Cloud, a notification is displayed.
 
 [![](http://projectdanube.github.io/xdi-ninja/shot_ninja_9.png)](http://projectdanube.github.io/xdi-ninja/shot_ninja_9.png)
