@@ -18,33 +18,25 @@ An XDI discovery step will be performed to find your XDI Cloud. You will also be
 
 [![](http://projectdanube.github.io/xdi-ninja/shot_ninja_2.png)](http://projectdanube.github.io/xdi-ninja/shot_ninja_2.png)
 
-***
+***will 
 
-**Step 3:** After clicking the "Continue" button, the XDI Connect Service discovers the user's XDI Auth Service. This is the component of the user's XDI Cloud responsible for processing XDI connection requests.
+**Step 3:** Next to your own Cloud Card, you may click a "Preferences" button. This is an easy way to log in to your [Cloud Manager](https://cloud-manager.xdi2.org/), where you can create and manage your Cloud Cards.
 
 [![](http://projectdanube.github.io/xdi-ninja/shot_ninja_3.png)](http://projectdanube.github.io/xdi-ninja/shot_ninja_3.png)
 
-The user clicks the "Continue to your Personal Cloud" button. Note that in a production environment, steps 2 and 3 can be combined for better user experience.
-
 ***
 
-**Step 4:** After clicking the "Continue to your Personal Cloud" button, the XDI connection request is submitted to the user's XDI Auth Service.
+**Step 4:** In the right half of the popup window, you may add other people's Cloud Cards.
 
 [![](http://projectdanube.github.io/xdi-ninja/shot_ninja_4.png)](http://projectdanube.github.io/xdi-ninja/shot_ninja_4.png)
 
-At this point, the user is asked to authenticate to their XDI Auth Service, before the XDI connection request can be processed.
-
-The user types their password and clicks the "Continue" button. Additional authentication options may be possible depending on the configuration of the XDI Auth Service. A cookie can be set to omit this step in subsequent flows.
+Adding other people's Cloud Cards uses the XDI public link contract and therefore does not require authentication.
 
 ***
 
-**Step 5:** After clicking the "Continue" button, the XDI Auth Service examines the XDI connection request and retrieves the XDI link contract template it references.
+**Step 5:** Just like your own Cloud Cards on the left half, other people's Cloud Cards on the right half are also periodically refreshed.
 
 [![](http://projectdanube.github.io/xdi-ninja/shot_ninja_5.png)](http://projectdanube.github.io/xdi-ninja/shot_ninja_5.png)
-
-The details of the XDI connection request are presented to the user, who is asked to approve or reject it. An arrow on the screen indicates that personal data will flow from the user (AA) to the RA's website.
-
-Note that this demo does not show certain advanced features of XDI, such as optional permissions or usage policies.
 
 ***
 
