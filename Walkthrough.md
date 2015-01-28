@@ -2,62 +2,21 @@ This is a description and walkthrough for the XDI Ninja! browser plugin that is 
 
 ## Scenario
 
-You install a plugin in your browser. You can add you own "cloud addresses" as well as other people's cloud addresses. Cloud addresses point to Cloud Cards, which in turn contain attributes such as first name, last name, etc.
+You install a plugin in your browser. You can add you own "cloud addresses" as well as other people's cloud addresses. Cloud addresses point to Cloud Cards, which in turn contain attributes such as first name, last name, etc. This assumes that you and/or other people have already created Cloud Cards using the [Cloud Manager](https://cloud-manager.xdi2.org/).
 
 ## Walkthrough
 
-**Step 1:** The user (AA) views the RA's website in their browser.
+**Step 1:** You start by clicking on the XDI Ninja! button in the browser toolbar. This opens a popup window. Continue by typing one of you own "cloud addresses". For example, this could be **=markus#home** for a "Home" Cloud Card, or **=markus** for a default Cloud Card.
 
 [![](http://projectdanube.github.io/xdi-ninja/shot_ninja_1.png)](http://projectdanube.github.io/xdi-ninja/shot_ninja_1.png)
 
-The website has an "XDI Connect" button, which contains an XDI connection request. The purpose of the XDI connection request is to ask the AA to establish a new XDI link contract in the AA's XDI Cloud. The XDI connection request also asks for the AA's XDI cloud number.
-
-The user clicks the "XDI Connect" button.
-
-The XDI connection request embedded in the "XDI Connect" button:
-
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0/$is()/({$to})
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0/$do/({$to}/[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa)[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa#community$do
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0$do/$do{}/[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0<#return><$uri>&/&/"https://acmenews.projectdanube.org/acmenews-return"
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0<$sig>&/&/"....."
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0<$sig>/$is#/$sha$256$rsa$2048
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1/$is()/({$to})
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1/$do/({$to}/[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5)[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login$do
-	([+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1$do/$get)/$is$ref/{}
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1<#return><$uri>&/&/"https://acmenews.projectdanube.org/acmenews-return"
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1<$sig>/$is#/$sha$256$rsa$2048
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1<$sig>&/&/"....."
-
-Return URI of the RA:
-
-	https://acmenews.projectdanube.org/acmenews-return
-
-Address of the XDI link contract template:
-
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}
-
-Address of the AA's XDI community link contract:
-
-	({$to}/[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa)[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa#community$do
-
-XDI link contract template:
-
-	([+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}/$get)/$is$ref/{}
-	([+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}$if$and/$true){$from}/$is/[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5
-	([+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}$if$and/$true){$msg}<$sig><$valid>&/&/true
+An XDI discovery step will be performed to find your XDI Cloud. You will also be asked to authenticate with a secret token (password).
 
 ***
 
-**Step 2:** After clicking the "XDI Connect" button, the XDI connection request is submitted to the XDI Connect Service.
+**Step 2:** Now your Cloud Card should be added and visible in the popup window. All public attributes of the Cloud Card are displayed and periodically refreshed.
 
 [![](http://projectdanube.github.io/xdi-ninja/shot_ninja_2.png)](http://projectdanube.github.io/xdi-ninja/shot_ninja_2.png)
-
-The sole purpose of this service is to find the user's XDI Auth Service. This intermediate step is necessary because XDI cloud names and cloud numbers are abstract identifiers that rely on a Discovery Service.
-
-Possible alternatives to the XDI Connect Service may be: 1. Using an XDI-aware browser plugin to intercept the "XDI Connect" button, or 2. Using client-side JavaScript to fulfill the same purpose as the XDI Connect Service.
-
-The user types their cloud name and clicks the "Continue" button. A cookie can be set to omit this step in subsequent flows.
 
 ***
 
