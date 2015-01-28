@@ -92,12 +92,12 @@ Example XDI message to update an attribute on the Cloud Card:
 
 ***
 
-**Step 8:** This is an "internal view" of the RA's website. It lists the most recent successful XDI Connect flows, and the users' cloud numbers.
+**Step 8:** When an attribute on a Cloud Card is updated, everyone who is "following" the Cloud Card will receive a notification with the new attribute value.
 
 [![](http://projectdanube.github.io/xdi-ninja/shot_ninja_8.png)](http://projectdanube.github.io/xdi-ninja/shot_ninja_8.png)
 
 ***
 
-**Step 9:** After completing the XDI Connect flow, the AA may log in to their [Cloud Manager](https://cloud-manager.xdi2.org/) and view the XDI link contract that has been instantiated.
+**Step 9:** The XDI Ninja! plugin also has functionality that integrates with the [Cloud Messenger](http://cloud-messenger.xdi2.org/). When a new message arrives in your XDI Cloud, a notification is displayed.
 
 [![](http://projectdanube.github.io/xdi-ninja/shot_ninja_9.png)](http://projectdanube.github.io/xdi-ninja/shot_ninja_9.png)
