@@ -2,11 +2,11 @@ This is a description and walkthrough for the XDI Ninja! browser plugin that is 
 
 ## Scenario
 
-You install a plugin in your browser. You can add you own "cloud addresses" as well as other people's cloud addresses. Cloud addresses point to Cloud Cards, which in turn contain attributes such as first name, last name, etc. This assumes that you and/or other people have already created Cloud Cards using the [Cloud Manager](https://cloud-manager.xdi2.org/).
+You install a plugin in your browser. You can add you own "cloud addresses" as well as other people's "cloud addresses". Cloud addresses point to Cloud Cards, which in turn contain attributes such as first name, last name, etc. This assumes that you and/or other people have already created Cloud Cards using the [Cloud Manager](https://cloud-manager.xdi2.org/).
 
 ## Walkthrough
 
-**Step 1:** You start by clicking on the XDI Ninja! button in the browser toolbar. This opens a popup window. Continue by typing one of you own "cloud addresses". For example, this could be **=markus#home** for a "Home" Cloud Card, or **=markus** for a default Cloud Card.
+**Step 1:** You start by clicking on the XDI Ninja! button in the browser toolbar. This opens a popup window. Continue by typing one of you own "cloud addresses". For example, this could be **=markus#home** for a "home" Cloud Card, or **=markus** for a "default" Cloud Card.
 
 [![](http://projectdanube.github.io/xdi-ninja/shot_ninja_1.png)](http://projectdanube.github.io/xdi-ninja/shot_ninja_1.png)
 
@@ -18,9 +18,9 @@ An XDI discovery step will be performed to find your XDI Cloud. You will also be
 
 [![](http://projectdanube.github.io/xdi-ninja/shot_ninja_2.png)](http://projectdanube.github.io/xdi-ninja/shot_ninja_2.png)
 
-***will 
+***
 
-**Step 3:** Next to your own Cloud Card, you may click a "Preferences" button. This is an easy way to log in to your [Cloud Manager](https://cloud-manager.xdi2.org/), where you can create and manage your Cloud Cards.
+**Step 3:** Next to your own Cloud Card, you may click a "Preferences" icon. This is an easy way to log in to your [Cloud Manager](https://cloud-manager.xdi2.org/), where you can create and manage your Cloud Cards.
 
 [![](http://projectdanube.github.io/xdi-ninja/shot_ninja_3.png)](http://projectdanube.github.io/xdi-ninja/shot_ninja_3.png)
 
