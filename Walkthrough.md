@@ -75,7 +75,7 @@ Example XDI result:
 
 [![](http://projectdanube.github.io/xdi-ninja/shot_ninja_6.png)](http://projectdanube.github.io/xdi-ninja/shot_ninja_6.png)
 
-The web-based Cloud Card Viewer also makes it possible to initiate an "XDI Connect" flow and send a "connection invitation", in order to request access to private attributes on a Cloud Card. See the [walkthrough of the Cloud Card Viewer](https://github.com/projectdanube/xdi2-cloudcards/wiki/Walkthrough) for more information.
+The web-based Cloud Card Viewer also makes it possible to initiate an "XDI Connect" flow and accept a "connection invitation", in order to request access to private attributes on a Cloud Card.
 
 ***
 
