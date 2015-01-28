@@ -2,7 +2,7 @@ This is a description and walkthrough for the XDI Ninja! browser plugin that is 
 
 ## Scenario
 
-You install a plugin in your browser. You can add you own "cloud addresses" as well as other people's "cloud addresses". Cloud addresses point to Cloud Cards, which in turn contain attributes such as first name, last name, etc. This assumes that you and/or other people have already created Cloud Cards using the [Cloud Manager](https://cloud-manager.xdi2.org/).
+You install a plugin in your browser. You can add XDI addresses of your own Cloud Cards as well as other people's Cloud Cards. Cloud Cards contain attributes such as first name, last name, etc. This assumes that you and/or other people have already created Cloud Cards using the [Cloud Manager](https://cloud-manager.xdi2.org/).
 
 ## Walkthrough
 
