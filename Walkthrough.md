@@ -2,7 +2,7 @@ This is a description and walkthrough for the XDI Ninja! browser plugin that is 
 
 ## Scenario
 
-You install a plugin in your browser. You can add XDI addresses of your own Cloud Cards as well as other people's Cloud Cards. Cloud Cards contain attributes such as first name, last name, etc. This assumes that you and/or other people have already created Cloud Cards using the [Cloud Manager](https://cloud-manager.xdi2.org/) ([https://github.com/projectdanube/xdi2-manager](source)).
+You install a plugin in your browser. You can add XDI addresses of your own Cloud Cards as well as other people's Cloud Cards. Cloud Cards contain attributes such as first name, last name, etc. This assumes that you and/or other people have already created Cloud Cards using the [Cloud Manager](https://cloud-manager.xdi2.org/) ([source](https://github.com/projectdanube/xdi2-manager)).
 
 ## Walkthrough
 
@@ -36,7 +36,7 @@ Example XDI result:
 
 ***
 
-**Step 3:** Next to your own Cloud Card, you may click a "Preferences" icon. This is an easy way to log in to the [Cloud Manager](https://cloud-manager.xdi2.org/) ([https://github.com/projectdanube/xdi2-manager](source)), where you can create and manage your Cloud Cards.
+**Step 3:** Next to your own Cloud Card, you may click a "Preferences" icon. This is an easy way to log in to the [Cloud Manager](https://cloud-manager.xdi2.org/) ([source](https://github.com/projectdanube/xdi2-manager)), where you can create and manage your Cloud Cards.
 
 [![](http://projectdanube.github.io/xdi-ninja/shot_ninja_3.png)](http://projectdanube.github.io/xdi-ninja/shot_ninja_3.png)
 
@@ -79,7 +79,7 @@ The web-based Cloud Card Viewer also makes it possible to initiate an "XDI Conne
 
 ***
 
-**Step 7:** For your own Cloud Cards, you may edit attributes directly in the XDI Ninja! popup window, without having to use the web-based [Cloud Manager](https://cloud-manager.xdi2.org/) ([https://github.com/projectdanube/xdi2-manager](source)).
+**Step 7:** For your own Cloud Cards, you may edit attributes directly in the XDI Ninja! popup window, without having to use the web-based [Cloud Manager](https://cloud-manager.xdi2.org/) ([source](https://github.com/projectdanube/xdi2-manager)).
 
 [![](http://projectdanube.github.io/xdi-ninja/shot_ninja_7.png)](http://projectdanube.github.io/xdi-ninja/shot_ninja_7.png)
 
@@ -98,6 +98,6 @@ Example XDI message to update an attribute on the Cloud Card:
 
 ***
 
-**Step 9:** The XDI Ninja! plugin also has functionality that integrates with the [Cloud Messenger](https://cloud-messenger.xdi2.org/) ([https://github.com/projectdanube/xdi2-messenger](source)). When a new message arrives in your XDI Cloud, a notification is displayed.
+**Step 9:** The XDI Ninja! plugin also has functionality that integrates with the [Cloud Messenger]([source](https://github.com/projectdanube/xdi2-messenger)). When a new message arrives in your XDI Cloud, a notification is displayed.
 
 [![](http://projectdanube.github.io/xdi-ninja/shot_ninja_9.png)](http://projectdanube.github.io/xdi-ninja/shot_ninja_9.png)
