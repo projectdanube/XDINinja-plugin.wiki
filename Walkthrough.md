@@ -71,28 +71,24 @@ Example XDI result:
 
 ***
 
-**Step 6:** Assuming the user approves, the XDI connection request is sent to their XDI Cloud, where a new XDI link contract is instantiated, based on the XDI link contract template.
+**Step 6:** Clicking on a Cloud Card displays it on the web using the [Cloud Card Viewer](http://cloud-cards.xdi2.org/).
 
 [![](http://projectdanube.github.io/xdi-ninja/shot_ninja_6.png)](http://projectdanube.github.io/xdi-ninja/shot_ninja_6.png)
 
-A confirmation page is displayed. The confirmation page has a "Return to +acmenews Website" button, which contains an XDI connection result. The purpose of the XDI connection result is to return to the RA's website the address of the new link contract instance. The user's XDI cloud number is also part of the XDI connection result.
-
-The user clicks the "Return to +acmenews Website" button.
-
-The XDI connection result embedded in the "Return to +acmenews Website" button:
-
-	/$is$ref/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}/#/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24/[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5)[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login$do
+The web-based Cloud Card Viewer also makes it possible to initiate an "XDI Connect" flow and send a "connection invitation", in order to request access to private attributes on a Cloud Card. See the walkthrough of the [Cloud Card Viewer](https://github.com/projectdanube/xdi2-cloudcards/wiki/Walkthrough) for more information.
 
 ***
 
-**Step 7:** After clicking the "Return to +acmenews Website" button, the XDI connection result is submitted to the RA's website.
+**Step 7:** For your own Cloud Cards, you may edit attributes directly in the XDI Ninja! popup window, without having to use the web-based Cloud Manager application.
 
 [![](http://projectdanube.github.io/xdi-ninja/shot_ninja_7.png)](http://projectdanube.github.io/xdi-ninja/shot_ninja_7.png)
 
-The RA's website examines and validates the XDI connection result. It contains the address of the new XDI link contract. It also contains the user's XDI cloud number, which the RA can use to establish a login session.
+Example XDI message to update an attribute on the Cloud Card:
 
-A confirmation page is displayed. This constitutes the end of the XDI Connect flow.
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24[$msg]!:uuid:f53f9eb9-b77a-877b-a5c3-09a9b6411852/$is()/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24[$msg]!:uuid:f53f9eb9-b77a-877b-a5c3-09a9b6411852/$do/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)$do
+	([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24[$msg]!:uuid:f53f9eb9-b77a-877b-a5c3-09a9b6411852$do/$set)=markus#home$card$public<#email>&/&/"markus.sabadello@gmail.com"
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24[$msg]!:uuid:f53f9eb9-b77a-877b-a5c3-09a9b6411852<$secret><$token>&/&/"....."
 
 ***
 
